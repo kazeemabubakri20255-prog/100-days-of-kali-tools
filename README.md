@@ -1,46 +1,40 @@
-# 🔥 100 Days of Kali Tools Challenge
+# Kali Tool Deep Dives
 
-> Deep-diving into every Kali Linux tool — one per day — with real lab targets.
+Notes on how individual Kali Linux tools actually work, written against real lab targets.
+Each deep dive goes past the flags and covers:
 
-## 🎯 The Mission
+- **Origin:** why the tool exists and what came before it
+- **Architecture:** how it's built and what it depends on
+- **Mechanism:** what happens underneath when it runs
+- **Commands:** the options that matter, with output from the lab
+- **Failure modes:** what breaks, and why
+- **Security lens:** the trust boundaries and assumptions the tool relies on
 
-Master 100 essential Kali tools by exploring:
+New tools are added as I study them. There is no fixed schedule.
 
-- **Origin** — Why it exists, what came before
-- **Architecture** — How it's built, dependencies
-- **Mechanism** — What happens underneath
-- **Commands** — Every flag explained
-- **Real Attacks** — Practical exploitation
-- **Failure Modes** — What breaks and why
-- **Security Lens** — Trust boundaries, assumptions
+## Lab
 
-## 🧪 My Lab
-
-| Machine | IP | Purpose |
-|---------|-----|---------|
+| Machine | IP | Role |
+|---------|-----|------|
 | Kali Linux | 192.168.56.100 | Attacker |
-| Metasploitable 2 | 192.168.56.101 | Linux Target |
-| Windows 10 | 192.168.56.106 | Windows Target |
+| Metasploitable 2 | 192.168.56.101 | Linux target |
+| Windows 10 | 192.168.56.106 | Windows target |
 
-## 📅 Progress Tracker
+Host-only VirtualBox network. Every target is mine and isolated from the internet.
 
-| Day | Tool | Category | Status | Notes |
-|-----|------|----------|--------|-------|
-| 001 | Nmap | Recon | ✅ | [Link](day-001-nmap/) |
-| 002 | Masscan | Recon | ⏳ | |
-| 003 | Amass | Recon | ⏳ | |
+## Tools
 
-## 🔗 Connect
+| Tool | Category | Notes |
+|------|----------|-------|
+| Nmap | Reconnaissance | [nmap/](nmap/) |
+
+Next up: Masscan, Amass.
+
+## Connect
 
 - **LinkedIn:** [Kazeem Abubakri](https://www.linkedin.com/in/kazeem-abubakri-9b8209386)
 - **GitHub:** [@kazeemabubakri20255-prog](https://github.com/kazeemabubakri20255-prog)
 
-## 📜 License
+## License
 
 MIT
-
----
-
-**Start Date:** September 28, 2026
-
-**End Date:** January 6, 2027

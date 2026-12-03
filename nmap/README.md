@@ -1,4 +1,4 @@
-# Day 1: Nmap — The Network Mapper
+# Nmap — The Network Mapper
 
 > **Category:** Information Gathering
 > **Difficulty:** ⭐⭐ Intermediate
